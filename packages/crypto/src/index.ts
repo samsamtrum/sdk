@@ -1,6 +1,7 @@
 export * from "./crypto";
 export * from "./turnkey";
 export * from "./proof";
+export * from "./webhooks";
 export {
   PRODUCTION_SIGNER_SIGN_PUBLIC_KEY,
   PRODUCTION_NOTARIZER_SIGN_PUBLIC_KEY,
